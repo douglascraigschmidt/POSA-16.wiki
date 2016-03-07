@@ -66,7 +66,7 @@
 64. [How long does it take for the post-processed videos, subtitles, and downloadable MP4 videos to appear for live lectures?](#64)
 65. [How can students get help if their solutions to the programming assignments aren't working?](#65)
 66. [What is a "hook method"?](#66)
-67. [Why do the times/days of the Live Lectures and Virtual Office Hours change?](#67)
+67. [Why do the times/days of the Virtual Office Hours change?](#67)
 68. [Why do programs fail to download images when running in the Android emulator?](#68)
 69. [Can 3rd-party concurrency libraries or frameworks be used for the programming assignments?](#69)
 70. [Will the source code for the programming assignment solutions be made available?](#70)
@@ -76,12 +76,8 @@
 74. [How Were Professor White's Videos Made and are there PDF Versions of His Material?](#74)
 75. [Can the Concepts Covered for Spring be Extended to Other Web Application Frameworks?](#75)
 76. [Can the software examples shown in this MOOC be used by students for other projects?](#76)
-77. [What will be the focus of the new POSA Content MOOC?](#77)
-78. [Why are all the fields in the example code and assignments prefixed with "m"?](#78)
-79. [Why is the POSA Communication MOOC longer than the other MOOCs in the MoCCA Specialization?](#79)
-80. [When will the final grades and certificates be available after the MOOC ends?](#80)
-81. [What is the impact of transitioning the MoCCA Specialization to the new Coursera platform?](#81)
-
+77. [Why are all the fields in the example code and assignments prefixed with "m"?](#78)
+79. [When will the final grades and certificates be available after the MOOC ends?](#80)
 
 ## FAQ
 
@@ -478,9 +474,9 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
     A hook method is a specific point in a framework-based program where developers can customize generic framework components with callbacks that the framework invokes to run application-specific logic. Hook methods in Java-based frameworks (such as Android) are typically defined by extending a super class or implementing an interface & overriding a virtual (possibly abstract) method. The run() method in a Java Thread/Runnable is a good example of a hook method that is discussed in the Week 1 lectures.
 
-67.  <a name="67"></a>**Why do the times/days of the Live Lectures and Virtual Office Hours change?**
+67.  <a name="67"></a>**Why do the times/days of the Virtual Office Hours change?**
 
-    There is no single time/day that is perfect for all the students from around the world. Moreover, I have other commitments during the week. As a result, the times/dates of the Live Lectures and Virtual Office Hours on Google Hangout may change from week-to-week. The schedule of the Google Hangout sessions for each will be posted prior to the start of each week. If you're unable to attend in person please feel free to post questions in the appropriate discussion forum (i.e., either Lectures or Virtual Office Hours) and I'll answer them during the session.
+    There is no single time/day that is perfect for all the students from around the world. Moreover, I have other commitments during the week. As a result, the times/dates of the Virtual Office Hours on Google Hangout may change from week-to-week. The schedule of the Google Hangout sessions for each will be posted prior to the start of each week. If you're unable to attend in person please feel free to post questions in the appropriate discussion forum (i.e., either Lectures or Virtual Office Hours) and I'll answer them during the session.
 
 68.  <a name="68"></a>**Why do programs fail to download images when running in the Android emulator?**
 
@@ -518,64 +514,11 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
       Yes, please see the <A HREF="http://www.dre.vanderbilt.edu/~schmidt/MOOC-license.html">MOOC open-source license</A> for details on how to use the software examples shown in this MOOC in other projects.
 
-77.  <a name="77"></a>**What will be the focus of the new POSA Content MOOC?**
-
-      The Fall 2015 offering of the MoCCA Specialization will include a new MOOC entitled "Programming Mobile Services for Android Handheld Systems: Content".  This MOOC is optional for the Fall 2015 MoCCA Specialization (but will be mandatory for the 2016 MoCCA Specialization) and will be inserted after the "Programming Mobile Services for Android Handheld Systems: Communication" MOOC and before the "Programming Cloud Services for Android Handheld Systems: Spring" MOOC.  Here's a rough outline of what will be covered in this MOOC (which is subject to change):
-
-    * Section 1: Introduction to Data Management on Android
-<UL>
-<LI>Part 1: Overview of Java and Android File I/O Classes
-<LI>Part 2: Overview of Relational Databases and SQL
-<LI>Part 3: Overview of SQLite
-<LI>Part 4: Programming with SQLite
-</UL>
-
-    * Section 2: Introduction to Content Management on Android
-<UL>
-<LI>Part 1: Overview of Android Content Providers
-<LI>Part 2: Overview of Android Content Resolvers
-<LI>Part 3: Developing Custom Content Providers
-<LI>Part 4: Concurrent and Asynchronous Access to Content Providers
-</UL>
-
-    * Section 3: Synchronizing Client and Server Data via Content Providers
-<UL>
-<LI>Part 1: Using Content Providers to Access RESTful Web Services
-<LI>Part 2: Synchronizing Android Clients and Web Services via SyncAdapters
-</UL>
-
-    * Section 4: Case Study Analyzes of Android Content Management
-<UL>
-<LI>Part 1: The ContactsProvider Case Study
-<LI>Part 2: The HobbitProvider Case Study
-<LI>Part 3: The WeatherService Case Study
-<LI>Part 4: The VideoUploadClient Case Study
-</UL>
-
-78.  <a name="78"></a>**Why are all the fields in the example code and assignments prefixed with 'm'?**
+77.  <a name="77"></a>**Why are all the fields in the example code and assignments prefixed with 'm'?**
 
       This naming convention is used throughout all the Android source code, which is available for browsing online [here](https://android.googlesource.com "Link: https://android.googlesource.com") or for downloading [here](http://source.android.com "Link: http://source.android.com"). 
 
-79.  <a name="79"></a>**Why is the POSA Communication MOOC longer than the other MOOCs in the MoCCA Specialization?**
-
-      The POSA Communication MOOC starts at the end of November and runs during the winter holidays when many students won't be able to participate fully in the course.  Therefore, even though there's still ~5 weeks of material in the MOOC (just like the other MOOCs in the MoCCA Specialization), we've scheduled the deadlines to be more flexible to accommodate student holidays. 
-
-80.  <a name="80"></a>**When will the final grades and certificates be available after the MOOC ends?**
+78.  <a name="78"></a>**When will the final grades and certificates be available after the MOOC ends?**
 
        The final grades and certificates are typically available 2-3 weeks after the MOOC ends.
 
-81. <a name="81"></a>**What is the impact of transitioning the MoCCA Specialization to the new Coursera platform?**
-
-       The MoCCA Specialization (like a Coursera Specializations) is migrating to the new Coursera platform, which will have the following impacts
-
-    * The future sessions that were open (posacontent, mobilecloudprogram, and mobilecloudsecurity) have been closed for enrollment. Learners who have enrolled and paid for these individual courses will be refunded, as they will run on the new platform. Refunds will be processed in early January, and if they'd like to take those respective courses on the new platform, they can pre-enroll and will have to submit a new payment.
-
-    * Learners that have completed any MOOCs in the MoCCA Specialization on the old platform will receive credit for the respective MOOCs on the new platform.
-
-   * Learners who have paid for and earned/are currently earning any of the certificates need not worry. Their progress will be carried over to the new platform. This includes those currently working in the open session (posacommunication)
-
-   * All bulk pay learners will have their payments carried over to the new platform
-
-   * If a learner has completed any of the four MOOCs in the specialization that come prior to the new MOOC (posacontent, which is described in [FAQ item #77](#77)), they will have credit for it; therefore it shouldn't hinder their ability to earn a certificate for the entire MOOC Specialization.
-
-   * Some of these resolutions won't be immediately visible as the Coursera engineering teams are working at limited capacity during the holidays. All transitory issues will be handled by the week of January 4th, once Coursera is back up to their full capacity.
